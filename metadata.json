@@ -1,0 +1,7 @@
+{
+  "name": "WIIIIIN Raffle App",
+  "description": "A high-energy lottery and raffle platform for customers, merchants, and admins with a bright, celebratory UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
